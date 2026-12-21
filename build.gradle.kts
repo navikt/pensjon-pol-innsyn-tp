@@ -1,12 +1,12 @@
 group = "no.nav.pensjon"
 version = "1"
 
-val commonsLang3Version = "3.21.0"
+val commonsLang3Version = "3.22.0"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.spring") version "2.4.21"
-    id("org.springframework.boot") version "4.1.1"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.spring") version "2.5.0"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
 }
 
@@ -20,8 +20,8 @@ repositories {
 
 dependencies {
     implementation(kotlin("reflect"))
-    implementation("com.azure.spring:spring-cloud-azure-starter-active-directory:7.4.0")
-    implementation("io.micrometer:micrometer-registry-prometheus:1.17.2")
+    implementation("com.azure.spring:spring-cloud-azure-starter-active-directory:7.5.0")
+    implementation("io.micrometer:micrometer-registry-prometheus:1.18.1")
     implementation("net.logstash.logback:logstash-logback-encoder:9.0")
     implementation("org.apache.poi:poi-ooxml:5.5.1")
     implementation("org.springframework.boot:spring-boot-starter-web")
@@ -34,7 +34,7 @@ dependencies {
     implementation("org.apache.commons:commons-lang3:$commonsLang3Version")
     testImplementation(kotlin("test-junit5"))
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    testImplementation("org.wiremock.integrations:wiremock-spring-boot:4.4.3")
+    testImplementation("org.wiremock.integrations:wiremock-spring-boot:4.4.5")
     testImplementation("com.ninja-squad:springmockk:5.0.1")
     testImplementation("org.springframework.boot:spring-boot-starter-security-oauth2-client-test")
     testImplementation("org.springframework.boot:spring-boot-starter-security-oauth2-resource-server-test")
